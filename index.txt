@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DK Export - Home</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f4; }
+    header { background: #0073e6; color: white; padding: 20px; text-align: center; }
+    main { padding: 20px; max-width: 900px; margin: auto; background: white; }
+    section { margin-bottom: 30px; }
+    h1, h2 { color: #0073e6; }
+    footer { background: #333; color: white; text-align: center; padding: 10px; }
+    .editable { border: 1px dashed #ccc; padding: 10px; min-height: 50px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1 contenteditable="true">DK Export</h1>
+  <p contenteditable="true">Your trusted partner in global exports</p>
+</header>
+
+<main>
+  <section>
+    <h2>About Our Export Business</h2>
+    <div class="editable" contenteditable="true">
+      DK Export specializes in providing high-quality export services to clients worldwide. We deal with diverse products ensuring timely delivery and excellent customer satisfaction.
+    </div>
+  </section>
+
+  <section>
+    <h2>About Me</h2>
+    <div class="editable" contenteditable="true">
+      I am the founder of DK Export, passionate about connecting businesses globally through reliable export services. With years of experience, I ensure that every shipment meets industry standards and customer expectations.
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact Details</h2>
+    <div class="editable" contenteditable="true">
+      Email: contact@dkexport.com<br />
+      Phone: +123 456 7890<br />
+      Address: 123 Export Street, Business City, Country
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2025 DK Export. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
